@@ -16,4 +16,4 @@ python -m streamlit run app.py
 ```
 
 ## Output
-![App screenshot](screenshot.png)
+![App screenshot](output.png)
